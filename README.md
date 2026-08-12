@@ -7,7 +7,7 @@ A fast, smart, and lightweight Roblox Code Sniper & Auto Redeemer built for Robl
 Copy and execute the code below in your executor (Solara, Wave, Delta, Synapse, MacSploit, etc.):
 
 ```lua
-loadstring(game:HttpGet("https://raw.githubusercontent.com/hamzagazlaoui33-tech/ace-code-sniper/master/main.lua"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/fabrixo453/ace-code-sniper/master/main.lua"))()
 ```
 
 ---
